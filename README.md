@@ -10,7 +10,7 @@ Hi, I'm Ruby. I design human-centered interfaces and experiences, with a focus o
 ## Portfolio & Resume
 
 - Portfolio: [rubyw.de](https://rubyw.de)
-- Resume: [rubywu-ux.github.io/rubywu-resume](https://rubywu-ux.github.io/rubywu-resume/resume.html)
+- Resume: [View resume (PDF)](https://drive.google.com/file/d/1_G2HR-hnqo7MGKR3k97q4y3wPmMM_jim/view)
 
 ## Selected Work
 
